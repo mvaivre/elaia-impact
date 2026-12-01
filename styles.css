@@ -11,7 +11,7 @@
   --paper: #fffaf3;
   --ink: #20160f;
   --muted: #5c4d44;
-  --orange: #f05b2a;
+  --orange: #e5772c;
   --petrol: #286672;
   --peach: #fae3d1;
   --mist: #e1f1ee;
@@ -123,6 +123,12 @@ a:focus-visible {
 .hero h1 span {
   display: block;
   color: var(--orange);
+}
+
+@media (prefers-contrast: more) {
+  .hero h1 span {
+    color: var(--ink);
+  }
 }
 
 .hero-copy p {
