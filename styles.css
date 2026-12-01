@@ -12,9 +12,9 @@
   --ink: #20160f;
   --muted: #5c4d44;
   --orange: #e5772c;
-  --petrol: #286672;
+  --green: #48623a;
   --peach: #fae3d1;
-  --mist: #e1f1ee;
+  --green-light: #edf4df;
   --line: #e5d8c7;
   --gutter: clamp(1.25rem, 5.25vw, 5.5rem);
   --display-font: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
@@ -89,7 +89,7 @@ a:focus-visible {
   gap: 0 clamp(1rem, 3.2vw, 2.75rem);
   font-size: .9375rem;
   font-weight: 600;
-  color: var(--petrol);
+  color: var(--green);
 }
 
 .site-header nav a {
@@ -186,7 +186,7 @@ a:focus-visible {
 
 .mission h2,
 .vision h2 {
-  color: var(--petrol);
+  color: var(--green);
   font-family: var(--display-font);
   font-size: clamp(2.8rem, 5vw, 4.75rem);
   font-weight: 300;
@@ -202,14 +202,14 @@ a:focus-visible {
 }
 
 strong {
-  color: var(--petrol);
+  color: var(--green);
   font-weight: 600;
 }
 
 .vision {
   display: grid;
   grid-template-columns: 1fr 1.19fr;
-  background: var(--mist);
+  background: var(--green-light);
 }
 
 .vision-copy {
@@ -226,7 +226,7 @@ strong {
   grid-area: 1 / 1;
   display: grid;
   grid-template-rows: 1fr auto;
-  color: var(--petrol);
+  color: var(--green);
 }
 
 .vision-photo img {
@@ -252,7 +252,7 @@ strong {
 }
 
 .footer-brand {
-  color: var(--petrol);
+  color: var(--green);
   font-size: .9375rem;
   font-weight: 700;
   letter-spacing: .09em;
