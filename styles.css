@@ -99,6 +99,12 @@ a:focus-visible {
   text-decoration: none;
 }
 
+.site-header nav .lang {
+  padding-inline-start: clamp(1rem, 3.2vw, 2.75rem);
+  border-inline-start: 1px solid var(--line);
+  color: var(--green);
+}
+
 .site-header nav a:hover,
 .site-header nav a[aria-current="page"],
 .footer-brand:hover {
@@ -130,6 +136,10 @@ a:focus-visible {
 .hero h1 span {
   display: block;
   color: var(--orange);
+}
+
+.hero h1 span.inline {
+  display: inline;
 }
 
 @media (prefers-contrast: more) {
