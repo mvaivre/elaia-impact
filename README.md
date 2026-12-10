@@ -16,4 +16,4 @@ La personne qui publie doit avoir un accès **Write** au dépôt. Une fois les m
 
 Sur l’offre Starter, le FTP utilise le port 21 sans chiffrement. GitHub protège les secrets stockés dans l’environnement, mais le compte FTP et les fichiers transitent en clair jusqu’à Infomaniak. Utiliser un mot de passe dédié à ce compte.
 
-Le [Web FTP d’Infomaniak](https://www.infomaniak.com/fr/support/faq/1130/acceder-rapidement-au-serveur-web-ftp) permet aussi de publier depuis le Manager. Déposer `styles.css` et le dossier `assets/`, puis `index.html`, dans le dossier public du site.
+Le [Web FTP d’Infomaniak](https://www.infomaniak.com/fr/support/faq/1130/acceder-rapidement-au-serveur-web-ftp) permet aussi de publier depuis le Manager. Déposer `styles.css`, le dossier `assets/` et les pages `.html` (en dernier `index.html`) dans le dossier public du site.

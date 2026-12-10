@@ -64,7 +64,8 @@ def main():
     if asset_directory.is_symlink():
         raise SystemExit("Le dossier assets doit être un dossier du dépôt.")
     assets = sorted(path for path in asset_directory.rglob("*") if path.is_file())
-    files = [*assets, Path("styles.css"), Path("index.html")]
+    pages = sorted(path for path in Path(".").glob("*.html") if path.name != "index.html")
+    files = [*assets, Path("styles.css"), *pages, Path("index.html")]
     if not assets or any(not path.is_file() or path.is_symlink() for path in files):
         raise SystemExit("Les fichiers du site à publier sont manquants ou invalides.")
 
