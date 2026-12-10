@@ -186,7 +186,7 @@ a:focus-visible {
 
 .mission h2,
 .vision h2 {
-  color: var(--green);
+  color: var(--orange);
   font-family: var(--display-font);
   font-size: clamp(2.8rem, 5vw, 4.75rem);
   font-weight: 300;
