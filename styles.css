@@ -15,7 +15,6 @@
   --green: #48623a;
   --peach: #fae3d1;
   --green-light: #edf4df;
-  --orange-light: color-mix(in srgb, var(--orange) 32%, var(--paper));
   --line: #e5d8c7;
   --gutter: clamp(1.25rem, 5.25vw, 5.5rem);
   --display-font: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
@@ -284,7 +283,8 @@ strong {
 
 .card {
   padding: clamp(1.25rem, 2.5vw, 2rem);
-  background: var(--orange-light);
+  background: var(--green);
+  color: var(--paper);
 }
 
 .page-title {
