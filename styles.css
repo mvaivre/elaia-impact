@@ -216,7 +216,7 @@ strong {
 .vision {
   display: grid;
   grid-template-columns: 1fr 1.19fr;
-  background: var(--green-light);
+  background: var(--peach);
 }
 
 .vision-copy {
@@ -283,8 +283,7 @@ strong {
 
 .card {
   padding: clamp(1.25rem, 2.5vw, 2rem);
-  background: var(--green);
-  color: var(--paper);
+  background: var(--green-light);
 }
 
 .page-title {
