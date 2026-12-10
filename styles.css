@@ -290,59 +290,34 @@ strong {
   background: var(--peach);
 }
 
-.card h2 {
-  margin-block-end: .5rem;
+.page-title {
+  margin-block-end: clamp(2rem, 4vw, 3.5rem);
+}
+
+.group + .group {
+  margin-block-start: clamp(2.5rem, 5vw, 4rem);
+}
+
+.group h2 {
+  margin-block-end: 1.25rem;
+  color: var(--green);
+  font-size: .9375rem;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  margin: 0;
   font-family: var(--display-font);
   font-size: clamp(1.9rem, 3vw, 2.5rem);
   font-weight: 300;
   line-height: 1.05;
 }
 
-.card .role {
-  margin-block-end: .9rem;
+.contact-mail {
   color: var(--green);
   font-weight: 600;
-}
-
-.card p {
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.placeholder {
-  display: inline-block;
-  margin-block-end: .75rem;
-  padding: .2rem .55rem;
-  border: 1px dashed var(--orange);
-  color: var(--ink);
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-
-.contact-list {
-  display: grid;
-  gap: 1.5rem;
-  max-width: 46rem;
-  padding: clamp(1.5rem, 3vw, 2.5rem);
-  background: var(--green-light);
-}
-
-.contact-list div {
-  display: grid;
-  gap: .3rem;
-}
-
-.contact-list dt {
-  color: var(--green);
-  font-weight: 600;
-}
-
-.contact-list dd {
-  margin: 0;
-  color: var(--muted);
-  font-size: clamp(1.0625rem, 1.4vw, 1.2rem);
 }
 
 .site-footer {
