@@ -138,6 +138,10 @@ a:focus-visible {
   color: var(--orange);
 }
 
+.hero h1 span.inline {
+  display: inline;
+}
+
 @media (prefers-contrast: more) {
   .hero h1 span {
     color: var(--ink);
