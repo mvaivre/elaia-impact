@@ -283,11 +283,8 @@ strong {
 
 .card {
   padding: clamp(1.25rem, 2.5vw, 2rem);
-  background: var(--green-light);
-}
-
-.card:nth-child(even) {
-  background: var(--peach);
+  background: var(--green);
+  color: var(--paper);
 }
 
 .page-title {
