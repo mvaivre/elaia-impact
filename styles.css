@@ -419,7 +419,7 @@ strong {
 }
 
 .bio p + p {
-  margin-block-start: 1rem;
+  margin-block-start: .35rem;
 }
 
 .bio-close {
