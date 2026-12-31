@@ -336,7 +336,7 @@ strong {
   text-align: start;
 }
 
-button.person,
+.person,
 .bio-close {
   cursor: pointer;
 }
@@ -412,6 +412,10 @@ button.person,
   color: var(--muted);
   font-size: 1.0625rem;
   line-height: 1.6;
+}
+
+.bio p + p {
+  margin-block-start: 1rem;
 }
 
 .bio-close {
