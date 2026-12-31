@@ -65,9 +65,26 @@
         </ul>
         <h3>Comité</h3>
         <ul class="cards" aria-label="Comité">
-          <li class="card">Maryna Yazianok</li>
-          <li class="card">Jo Morten Kåven</li>
+          <li>
+            <button class="person" type="button" popovertarget="bio-maryna" aria-haspopup="dialog">
+              <img src="./assets/maryna-yazianok.webp" alt="" width="666" height="763" loading="lazy" decoding="async">
+              <span class="person-name">Maryna Yazianok</span>
+              <span class="person-more">Lire la biographie</span>
+            </button>
+          </li>
+          <li class="person">
+            <img src="./assets/jo-morten-kaven.webp" alt="" width="800" height="800" loading="lazy" decoding="async">
+            <span class="person-name">Jo Morten Kåven</span>
+          </li>
         </ul>
+        <dialog class="bio" id="bio-maryna" popover aria-labelledby="bio-maryna-nom">
+          <button class="bio-close" type="button" popovertarget="bio-maryna" popovertargetaction="hide" aria-label="Fermer">×</button>
+          <img src="./assets/maryna-yazianok.webp" alt="Maryna Yazianok" width="666" height="763" loading="lazy" decoding="async">
+          <div class="bio-copy">
+            <h4 id="bio-maryna-nom">Maryna Yazianok</h4>
+            <p>Maryna Yazianok est une professionnelle des droits humains, spécialisée dans l’éducation, l’égalité et la construction de sociétés plus inclusives. Elle a travaillé avec plusieurs organisations internationales et ONG à Genève, dont le Comité international de la Croix-Rouge (CICR) et l’Alliance mondiale des institutions nationales des droits de l’homme (GANHRI). Elle se consacre aujourd’hui à la formation aux droits humains et à des initiatives communautaires en Catalogne, en Espagne. Titulaire d’un master en études internationales sur les médias, le pouvoir et la différence de l’Université Pompeu Fabra de Barcelone, elle se passionne pour les langues, les différentes cultures et les multiples façons de voir le monde.</p>
+          </div>
+        </dialog>
       </div>
     </section>
 
