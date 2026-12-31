@@ -45,7 +45,8 @@ a {
   text-underline-offset: .23em;
 }
 
-a:focus-visible {
+a:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 5px;
 }
@@ -320,6 +321,115 @@ strong {
   line-height: 1.05;
 }
 
+.cards:has(.person) {
+  row-gap: 2rem;
+}
+
+.person {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+.person,
+.bio-close {
+  cursor: pointer;
+}
+
+.person img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.person-name {
+  display: block;
+  margin-block-start: .75rem;
+  font-family: var(--display-font);
+  font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+  font-weight: 300;
+  line-height: 1.05;
+}
+
+.person-more {
+  display: block;
+  margin-block-start: .4rem;
+  color: var(--green);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+.person:hover .person-more {
+  text-decoration-thickness: 2px;
+}
+
+.bio {
+  width: min(56rem, 100% - 2 * var(--gutter));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 0;
+  overflow: auto;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.bio:popover-open {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  align-items: start;
+  gap: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.bio::backdrop {
+  background: rgb(32 22 15 / .6);
+}
+
+.bio img {
+  width: 100%;
+  height: auto;
+}
+
+.bio h4 {
+  margin: 0 3rem 1rem 0;
+  color: var(--orange);
+  font-family: var(--display-font);
+  font-size: clamp(2.25rem, 4vw, 3rem);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.bio p {
+  color: var(--muted);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.bio p + p {
+  margin-block-start: 1rem;
+}
+
+.bio-close {
+  position: absolute;
+  inset: .5rem .5rem auto auto;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 300 2rem/1 var(--display-font);
+}
+
 .contact-mail {
   color: var(--green);
   font-weight: 600;
@@ -359,6 +469,26 @@ strong {
 
   .hero h1 {
     font-size: clamp(3.25rem, 12vw, 5.5rem);
+  }
+
+  .bio:popover-open {
+    grid-template-columns: 1fr;
+  }
+
+  .bio img {
+    grid-area: 1 / 1;
+    max-width: min(16rem, 100% - 3rem);
+  }
+
+  .bio-copy {
+    grid-area: 2 / 1;
+  }
+
+  .bio-close {
+    position: sticky;
+    inset: 0 auto auto;
+    grid-area: 1 / 1 / span 2;
+    justify-self: end;
   }
 
   .vision-copy,

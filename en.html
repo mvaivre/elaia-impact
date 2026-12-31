@@ -65,9 +65,38 @@
         </ul>
         <h3>Board</h3>
         <ul class="cards" aria-label="Board">
-          <li class="card">Maryna Yazianok</li>
-          <li class="card">Jo Morten Kåven</li>
+          <li>
+            <button class="person" type="button" popovertarget="bio-maryna" aria-haspopup="dialog">
+              <img src="./assets/maryna-yazianok.webp" alt="" width="666" height="763" loading="lazy" decoding="async">
+              <span class="person-name">Maryna Yazianok</span>
+              <span class="person-more">Read biography</span>
+            </button>
+          </li>
+          <li>
+            <button class="person" type="button" popovertarget="bio-jo" aria-haspopup="dialog">
+              <img src="./assets/jo-morten-kaven.webp" alt="" width="800" height="800" loading="lazy" decoding="async">
+              <span class="person-name">Jo Morten Kåven</span>
+              <span class="person-more">Read biography</span>
+            </button>
+          </li>
         </ul>
+        <dialog class="bio" id="bio-maryna" popover aria-labelledby="bio-maryna-nom">
+          <button class="bio-close" type="button" popovertarget="bio-maryna" popovertargetaction="hide" aria-label="Close">×</button>
+          <img src="./assets/maryna-yazianok.webp" alt="Maryna Yazianok" width="666" height="763" loading="lazy" decoding="async">
+          <div class="bio-copy">
+            <h4 id="bio-maryna-nom">Maryna Yazianok</h4>
+            <p>Maryna Yazianok is a human rights professional focusing on education, equality and building more inclusive societies. She has worked with several international organisations and NGOs in Geneva, including the International Committee of the Red Cross (ICRC) and the Global Alliance of National Human Rights Institutions (GANHRI). She is now involved in human rights training and community initiatives in Catalonia, Spain. She holds a Master’s degree in International Studies in Media, Power and Difference from Pompeu Fabra University in Barcelona, and she is passionate about languages, different cultures and the many ways people see the world.</p>
+          </div>
+        </dialog>
+        <dialog class="bio" id="bio-jo" popover aria-labelledby="bio-jo-nom">
+          <button class="bio-close" type="button" popovertarget="bio-jo" popovertargetaction="hide" aria-label="Close">×</button>
+          <img src="./assets/jo-morten-kaven.webp" alt="Jo Morten Kåven" width="800" height="800" loading="lazy" decoding="async">
+          <div class="bio-copy">
+            <h4 id="bio-jo-nom">Jo Morten Kåven</h4>
+            <p>Jo Morten Kåven is a multifaceted Sámi artist, musician, and UN Delegate for the Sámi Council (NGO/ECOSOC) from Karasjok, Norway. Through his evocative encaustic paintings—layering heated wax—he gives tangible form to Sámi mythology, Arctic landscapes, and ancestral memory. His passion for the traditional yoik includes preserving this sacred art for future generations.</p>
+            <p>With a background in child and adolescent psychiatry and experience from the Sámi Parliament of Norway and international forums, his work bridges art, mental health, and Indigenous rights. He regularly exhibits and performs at venues like the Museum of Contemporary Circumpolar Art in Bern, NONAM in Zurich and at MEG in Geneva, where his workshops open powerful windows into Sámi culture, identity, and connection to land.</p>
+          </div>
+        </dialog>
       </div>
     </section>
 
