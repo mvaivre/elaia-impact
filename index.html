@@ -61,8 +61,25 @@
       <div>
         <h3>Direction</h3>
         <ul class="cards" aria-label="Direction">
-          <li class="card">Claire Moretto</li>
+          <li>
+            <button class="person" type="button" popovertarget="bio-claire" aria-haspopup="dialog">
+              <img class="cadre-bas" src="./assets/claire-moretto.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+              <span class="person-name">Claire Moretto</span>
+              <span class="person-more">Lire la biographie</span>
+            </button>
+          </li>
         </ul>
+        <dialog class="bio" id="bio-claire" popover aria-labelledby="bio-claire-nom">
+          <button class="bio-close" type="button" popovertarget="bio-claire" popovertargetaction="hide" aria-label="Fermer">×</button>
+          <img src="./assets/claire-moretto.webp" alt="Claire Moretto" width="900" height="1200" loading="lazy" decoding="async">
+          <div class="bio-copy">
+            <h4 id="bio-claire-nom">Claire Moretto, fondatrice d’ELAIA</h4>
+            <p>Du terrain aux Nations Unies, des vice-ministres aux peuples autochtones, Claire Moretto crée des ponts là où d’autres voient des frontières et les transforme en actions concrètes.</p>
+            <p>Depuis plus de dix ans, elle forme celles et ceux qui défendent et font appliquer les droits humains&nbsp;: dans le Pacifique, au Bangladesh, au Népal, au Bénin, au Kazakhstan. Sa carrière l’a aussi menée en Argentine, au cœur d’un réseau de 56 Alliances françaises, et jusqu’en Amazonie brésilienne pour mener des recherches auprès de peuples autochtones.</p>
+            <p>Union européenne, Fonds mondial, PNUD&nbsp;: elle a fait ses preuves au sein d’institutions de premier plan. En 2024, à Berlin, elle prononce avec le général Roméo Dallaire un discours d’ouverture sur la responsabilité de protéger.</p>
+            <p>Polyglotte et stratège, elle lance ELAIA avec une ambition claire&nbsp;: faire des droits humains et de la participation des communautés de véritables moteurs de développement des territoires.</p>
+          </div>
+        </dialog>
         <h3>Comité</h3>
         <ul class="cards" aria-label="Comité">
           <li>

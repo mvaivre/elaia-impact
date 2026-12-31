@@ -293,7 +293,7 @@ strong {
   text-transform: uppercase;
 }
 
-.block .cards + h3 {
+.block .cards ~ h3 {
   margin-block-start: 2rem;
 }
 
@@ -347,6 +347,10 @@ strong {
   aspect-ratio: 1;
   object-fit: cover;
   object-position: center top;
+}
+
+.person img.cadre-bas {
+  object-position: center bottom;
 }
 
 .person-name {
@@ -472,23 +476,34 @@ strong {
   }
 
   .bio:popover-open {
-    grid-template-columns: 1fr;
+    grid-template: 2.75rem auto auto / 1fr;
+    padding-block-start: 0;
+    row-gap: .75rem;
   }
 
   .bio img {
-    grid-area: 1 / 1;
-    max-width: min(16rem, 100% - 3rem);
+    grid-area: 2 / 1;
+    max-width: 16rem;
   }
 
   .bio-copy {
-    grid-area: 2 / 1;
+    grid-area: 3 / 1;
   }
 
   .bio-close {
     position: sticky;
     inset: 0 auto auto;
-    grid-area: 1 / 1 / span 2;
+    grid-area: 1 / 1 / span 3;
     justify-self: end;
+  }
+
+  .bio-close::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 -100vw;
+    z-index: -1;
+    background: var(--paper);
+    pointer-events: none;
   }
 
   .vision-copy,
