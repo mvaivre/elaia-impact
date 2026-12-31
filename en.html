@@ -61,8 +61,25 @@
       <div>
         <h3>Management</h3>
         <ul class="cards" aria-label="Management">
-          <li class="card">Claire Moretto</li>
+          <li>
+            <button class="person" type="button" popovertarget="bio-claire" aria-haspopup="dialog">
+              <img class="cadre-bas" src="./assets/claire-moretto.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+              <span class="person-name">Claire Moretto</span>
+              <span class="person-more">Read biography</span>
+            </button>
+          </li>
         </ul>
+        <dialog class="bio" id="bio-claire" popover aria-labelledby="bio-claire-nom">
+          <button class="bio-close" type="button" popovertarget="bio-claire" popovertargetaction="hide" aria-label="Close">×</button>
+          <img src="./assets/claire-moretto.webp" alt="Claire Moretto" width="900" height="1200" loading="lazy" decoding="async">
+          <div class="bio-copy">
+            <h4 id="bio-claire-nom">Claire Moretto, founder of ELAIA</h4>
+            <p>From the field to the United Nations, from deputy ministers to Indigenous peoples, Claire Moretto builds bridges where others see borders and turns them into concrete action.</p>
+            <p>For more than ten years, she has trained those who defend and enforce human rights: in the Pacific, Bangladesh, Nepal, Benin and Kazakhstan. Her career has also taken her to Argentina, at the heart of a network of 56 Alliances Françaises, and as far as the Brazilian Amazon to conduct research with Indigenous peoples.</p>
+            <p>European Union, Global Fund, UNDP: she has proven herself within leading institutions. In Berlin in 2024, she delivered an opening address with General Roméo Dallaire on the responsibility to protect.</p>
+            <p>A polyglot and strategist, she launched ELAIA with a clear ambition: to make human rights and community participation true drivers of local development.</p>
+          </div>
+        </dialog>
         <h3>Board</h3>
         <ul class="cards" aria-label="Board">
           <li>
